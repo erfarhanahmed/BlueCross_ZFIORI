@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_IOBJ" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <IOBJ>
+    <INFOOBJECT>/ERP/OPEYEAR</INFOOBJECT>
+    <VERSION>A</VERSION>
+    <TYPE>CHA</TYPE>
+    <OBJSTAT>ACT</OBJSTAT>
+    <ACTIVFL>X</ACTIVFL>
+    <FIELDNM>/B631/S_OPEYEAR</FIELDNM>
+    <ATRONLYFL>X</ATRONLYFL>
+    <TEXTSHORT>BPC Opening Year</TEXTSHORT>
+    <TEXTLONG>BPC Opening Year</TEXTLONG>
+    <CHAPRSNT>2</CHAPRSNT>
+    <CHANAV>0</CHANAV>
+    <CHASEL>0</CHASEL>
+    <CHABASNM>/ERP/OPEYEAR</CHABASNM>
+    <NOVALFL>X</NOVALFL>
+    <NOLANGU>X</NOLANGU>
+    <DATATP>CHAR</DATATP>
+    <INTLEN>000004</INTLEN>
+    <CONVEXIT>ALPHA</CONVEXIT>
+    <CONTTIMESTMP>20160707081829</CONTTIMESTMP>
+    <TXTDEF>1</TXTDEF>
+    <TXTTIMFL>0</TXTTIMFL>
+    <TXTTABFL>0</TXTTABFL>
+    <CNVSTATE>0</CNVSTATE>
+    <SIDCONVERT>N</SIDCONVERT>
+    <OUTPUTLEN>000004</OUTPUTLEN>
+    <F4QUERYEXEC>Q</F4QUERYEXEC>
+    <INFOAREA>/ERP/RTC</INFOAREA>
+    <LENG>000004</LENG>
+    <CHATP>GEN</CHATP>
+    <F4DEFAULT>M</F4DEFAULT>
+   </IOBJ>
+  </asx:values>
+ </asx:abap>
+</abapGit>

@@ -1,0 +1,3 @@
+sap.ui.define(["sap/ui/core/mvc/Controller","sap/ui/Device","sap/m/MessageBox","sap/m/MessageToast","sap/ui/core/Fragment","sap/ui/model/Filter","sap/ui/model/FilterOperator","sap/ui/core/date/UI5Date","sap/ui/model/json/JSONModel"],function(e,a,s,o,t,i,+
+p,r,n){"use strict";return e.extend("gatepassapp.controller.Home",{onInit:function(){console.log("Home loaded");this.byId("myImage").setSrc(sap.ui.require.toUrl("gatepassapp/images/gatepreview.png"))}})});                                                  
+//# sourceMappingURL=Home.controller.js.map                                                                                                                                                                                                                    

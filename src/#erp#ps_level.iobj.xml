@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_IOBJ" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <IOBJ>
+    <INFOOBJECT>/ERP/PS_LEVEL</INFOOBJECT>
+    <VERSION>A</VERSION>
+    <TYPE>CHA</TYPE>
+    <OBJSTAT>ACT</OBJSTAT>
+    <ACTIVFL>X</ACTIVFL>
+    <FIELDNM>/B631/S_PS_LEVEL</FIELDNM>
+    <CONTREL>APP606</CONTREL>
+    <TEXTSHORT>Level in Proj.Hier.</TEXTSHORT>
+    <TEXTLONG>Level in Project Hierarchy</TEXTLONG>
+    <CHAPRSNT>2</CHAPRSNT>
+    <CHANAV>0</CHANAV>
+    <CHASEL>0</CHASEL>
+    <CHABASNM>/ERP/PS_LEVEL</CHABASNM>
+    <NOVALFL>X</NOVALFL>
+    <TXTSHFL>X</TXTSHFL>
+    <DATATP>NUMC</DATATP>
+    <INTLEN>000003</INTLEN>
+    <CONTTIMESTMP>20110307161114</CONTTIMESTMP>
+    <BWAPPL>BW</BWAPPL>
+    <TXTTIMFL>0</TXTTIMFL>
+    <TXTTABFL>0</TXTTABFL>
+    <CNVSTATE>0</CNVSTATE>
+    <SIDCONVERT>V</SIDCONVERT>
+    <SIDMONFL>X</SIDMONFL>
+    <OUTPUTLEN>000003</OUTPUTLEN>
+    <F4QUERYEXEC>Q</F4QUERYEXEC>
+    <INFOAREA>NODESNOTCONNECTED</INFOAREA>
+    <LENG>000003</LENG>
+    <CHATP>GEN</CHATP>
+    <F4DEFAULT>M</F4DEFAULT>
+   </IOBJ>
+  </asx:values>
+ </asx:abap>
+</abapGit>

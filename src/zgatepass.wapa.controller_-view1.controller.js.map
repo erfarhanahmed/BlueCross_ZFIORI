@@ -1,0 +1,3 @@
+{"version":3,"file":"View1.controller.js","names":["sap","ui","define","Controller","SplitApp","Page","Button","extend","onInit","onToggleFullScreen","oSplitApp","this","getView","byId","oDetailPage","indexOfDetailPage","addDetailPage","removeDetailPage"+
+],"sources":["View1-dbg.controller.js"],"mappings":"AAAAA,IAAIC,GAAGC,OAAO,CACV,6BACA,gBACA,iBACF,aACA,gBAME,SAAUC,EAAYC,EAAUC,EAAMC,GAClC,aAEA,OAAOH,EAAWI,OAAO,+BAAgC,CACrDC,OAAQ,WAIR,EAcAC,mBAAoB,WAChB,IAAIC,EAAYC,KAAKC,UAAUC,KAAK,YACpC,IAAIC,EAAcH,KAA+
+KC,UAAUC,KAAK,cAGtC,GAAIH,EAAUK,kBAAkBD,MAAkB,EAAG,CAEnDJ,EAAUM,cAAcF,EAC1B,KAAO,CAELJ,EAAUO,iBAAiBH,EAC7B,CACF,GAGV","ignoreList":[]}                                                                                                                         

@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_IOBJ" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <IOBJ>
+    <INFOOBJECT>0UNIT</INFOOBJECT>
+    <VERSION>A</VERSION>
+    <TYPE>UNI</TYPE>
+    <OBJSTAT>ACT</OBJSTAT>
+    <ACTIVFL>X</ACTIVFL>
+    <FIELDNM>UNIT</FIELDNM>
+    <CONTREL>7.3/20</CONTREL>
+    <TEXTSHORT>Unit of Measure</TEXTSHORT>
+    <TEXTLONG>Unit of Measure</TEXTLONG>
+    <CHAPRSNT>1</CHAPRSNT>
+    <CHANAV>0</CHANAV>
+    <CHASEL>0</CHASEL>
+    <CHABASNM>0UNIT</CHABASNM>
+    <TXTSHFL>X</TXTSHFL>
+    <TXTMDFL>X</TXTMDFL>
+    <DATATP>UNIT</DATATP>
+    <INTLEN>000003</INTLEN>
+    <CONVEXIT>BUNIT</CONVEXIT>
+    <LOWERCASE>X</LOWERCASE>
+    <CHKTAB>T006</CHKTAB>
+    <UNITP>UNI</UNITP>
+    <CONTTIMESTMP>20061228113459</CONTTIMESTMP>
+    <BWAPPL>BW</BWAPPL>
+    <TXTTABFL>1</TXTTABFL>
+    <SIDCONVERT>N</SIDCONVERT>
+    <OUTPUTLEN>000003</OUTPUTLEN>
+    <CHNTAB>T006</CHNTAB>
+    <TXTTAB>T006A</TXTTAB>
+    <F4QUERYEXEC>Q</F4QUERYEXEC>
+    <LENG>000003</LENG>
+    <CHATP>FIX</CHATP>
+    <MDRCLNM>CL_RSMD_RS_0UNIT</MDRCLNM>
+    <F4DEFAULT>M</F4DEFAULT>
+   </IOBJ>
+  </asx:values>
+ </asx:abap>
+</abapGit>

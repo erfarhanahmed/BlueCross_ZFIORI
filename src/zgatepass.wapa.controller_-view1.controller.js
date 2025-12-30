@@ -1,0 +1,3 @@
+sap.ui.define(["sap/ui/core/mvc/Controller","sap/ui/Device","sap/m/SplitApp","sap/m/Page","sap/m/Button"],function(e,i,t,a){"use strict";return e.extend("gatepassapp.controller.View1",{onInit:function(){},onToggleFullScreen:function(){var e=this.getView(+
+).byId("splitApp");var i=this.getView().byId("detailPage");if(e.indexOfDetailPage(i)===-1){e.addDetailPage(i)}else{e.removeDetailPage(i)}}})});                                                                                                                
+//# sourceMappingURL=View1.controller.js.map                                                                                                                                                                                                                   

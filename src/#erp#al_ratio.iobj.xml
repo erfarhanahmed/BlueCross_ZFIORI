@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_IOBJ" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <IOBJ>
+    <INFOOBJECT>/ERP/AL_RATIO</INFOOBJECT>
+    <VERSION>A</VERSION>
+    <TYPE>KYF</TYPE>
+    <OBJSTAT>ACT</OBJSTAT>
+    <ACTIVFL>X</ACTIVFL>
+    <FIELDNM>/B631/S_AL_RATIO</FIELDNM>
+    <TEXTSHORT>Allocation Factor</TEXTSHORT>
+    <TEXTLONG>Allocation Factor</TEXTLONG>
+    <NOVALFL>X</NOVALFL>
+    <DATATP>DEC</DATATP>
+    <INTLEN>000013</INTLEN>
+    <KYFTP>NUM</KYFTP>
+    <AGGRGEN>SUM</AGGRGEN>
+    <AGGREXC>SUM</AGGREXC>
+    <KYFNAV>0</KYFNAV>
+    <CONTTIMESTMP>20151016135526</CONTTIMESTMP>
+    <BWAPPL>BW</BWAPPL>
+    <TXTTABFL>0</TXTTABFL>
+    <SIDCONVERT>N</SIDCONVERT>
+    <OUTPUTLEN>000034</OUTPUTLEN>
+    <LENG>000025</LENG>
+    <DECIMALS>000003</DECIMALS>
+   </IOBJ>
+  </asx:values>
+ </asx:abap>
+</abapGit>

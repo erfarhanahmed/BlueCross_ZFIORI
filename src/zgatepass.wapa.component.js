@@ -1,0 +1,3 @@
+sap.ui.define(["sap/ui/core/UIComponent","sap/ui/Device","gatepassapp/model/models"],function(e,t,i){"use strict";return e.extend("gatepassapp.Component",{metadata:{manifest:"json",config:{fullWidth:true}},init:function(){e.prototype.init.apply(this,argu+
+ments);this.getRouter().initialize();this.setModel(i.createDeviceModel(),"device")}})});                                                                                                                                                                       
+//# sourceMappingURL=Component.js.map                                                                                                                                                                                                                          

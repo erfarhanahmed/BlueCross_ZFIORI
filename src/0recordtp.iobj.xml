@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_IOBJ" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <IOBJ>
+    <INFOOBJECT>0RECORDTP</INFOOBJECT>
+    <VERSION>A</VERSION>
+    <TYPE>DPA</TYPE>
+    <OBJSTAT>ACT</OBJSTAT>
+    <ACTIVFL>X</ACTIVFL>
+    <FIELDNM>RECORDTP</FIELDNM>
+    <CONTREL>7.3/20</CONTREL>
+    <OWNER>SAP</OWNER>
+    <TEXTSHORT>Record type</TEXTSHORT>
+    <TEXTLONG>Record type</TEXTLONG>
+    <CHAPRSNT>2</CHAPRSNT>
+    <CHANAV>2</CHANAV>
+    <CHASEL>4</CHASEL>
+    <CHABASNM>0RECORDTP</CHABASNM>
+    <NOVALFL>X</NOVALFL>
+    <DATATP>NUMC</DATATP>
+    <INTLEN>000001</INTLEN>
+    <CONTTIMESTMP>20050504153743</CONTTIMESTMP>
+    <BWAPPL>BW</BWAPPL>
+    <TXTTIMFL>0</TXTTIMFL>
+    <TXTTABFL>0</TXTTABFL>
+    <CNVSTATE>0</CNVSTATE>
+    <SIDCONVERT>V</SIDCONVERT>
+    <SIDMONFL>X</SIDMONFL>
+    <OUTPUTLEN>000001</OUTPUTLEN>
+    <F4QUERYEXEC>Q</F4QUERYEXEC>
+    <LENG>000001</LENG>
+    <CHATP>FIX</CHATP>
+    <MDRCLNM>CL_RSMD_RS_SPEC</MDRCLNM>
+    <F4DEFAULT>D</F4DEFAULT>
+   </IOBJ>
+  </asx:values>
+ </asx:abap>
+</abapGit>

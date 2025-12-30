@@ -1,0 +1,3 @@
+sap.ui.define(["sap/ui/core/UIComponent","sap/ui/Device","eximapp/model/models"],function(e,i,t){"use strict";return e.extend("eximapp.Component",{metadata:{manifest:"json",config:{fullWidth:true}},init:function(){e.prototype.init.apply(this,arguments);t+
+his.getRouter().initialize();this.setModel(t.createDeviceModel(),"device");jQuery.sap.addUrlWhitelist("blob")}})});                                                                                                                                            
+//# sourceMappingURL=Component.js.map                                                                                                                                                                                                                          

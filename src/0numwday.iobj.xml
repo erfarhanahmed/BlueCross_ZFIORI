@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_IOBJ" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <IOBJ>
+    <INFOOBJECT>0NUMWDAY</INFOOBJECT>
+    <VERSION>A</VERSION>
+    <TYPE>KYF</TYPE>
+    <OBJSTAT>ACT</OBJSTAT>
+    <ACTIVFL>X</ACTIVFL>
+    <FIELDNM>NUMWDAY</FIELDNM>
+    <CONTREL>7.3/20</CONTREL>
+    <OWNER>SAP</OWNER>
+    <TEXTSHORT>Number of Workdays</TEXTSHORT>
+    <TEXTLONG>Number of Workdays</TEXTLONG>
+    <NOVALFL>X</NOVALFL>
+    <DATATP>INT4</DATATP>
+    <INTLEN>000004</INTLEN>
+    <KYFTP>INT</KYFTP>
+    <AGGRGEN>SUM</AGGRGEN>
+    <AGGREXC>SUM</AGGREXC>
+    <KYFNAV>0</KYFNAV>
+    <CONTTIMESTMP>20050314161137</CONTTIMESTMP>
+    <BWAPPL>BW</BWAPPL>
+    <TXTTABFL>0</TXTTABFL>
+    <SIDCONVERT>N</SIDCONVERT>
+    <OUTPUTLEN>000011</OUTPUTLEN>
+    <LENG>000010</LENG>
+   </IOBJ>
+  </asx:values>
+ </asx:abap>
+</abapGit>

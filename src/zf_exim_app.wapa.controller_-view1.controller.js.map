@@ -1,0 +1,3 @@
+{"version":3,"file":"View1.controller.js","names":["sap","ui","define","Controller","Fragment","Popup","extend","onInit","OnGenericTilePress","oEvent","console","log","NavUrl","getSource","getProperty","oRouter","core","UIComponent","getRouterFor","this"+
+,"navTo"],"sources":["View1-dbg.controller.js"],"mappings":"AAAAA,IAAIC,GAAGC,OAAO,CACb,wCACG,6BACA,uBACH,qBAED,SAAUC,EAAYC,EAAUC,GAC5B,aAEA,OAAOF,EAAWG,OAAO,2BAA4B,CACjDC,OAAQ,WAER,EAEAC,mBAAmB,SAASC,GACxBC,QAAQC,IAAIF,GACZ,IAAIG,EAASH,EAAOI,YAAYC,YAAY,+
+OAC5C,IAAIC,EAAUf,IAAIC,GAAGe,KAAKC,YAAYC,aAAaC,MACvCJ,EAAQK,MAAMR,EAC9B,GAmCR","ignoreList":[]}                                                                                                                                                               

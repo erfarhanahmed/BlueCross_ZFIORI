@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_IOBJ" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <IOBJ>
+    <INFOOBJECT>0MANDT</INFOOBJECT>
+    <VERSION>A</VERSION>
+    <TYPE>CHA</TYPE>
+    <OBJSTAT>ACT</OBJSTAT>
+    <ACTIVFL>X</ACTIVFL>
+    <FIELDNM>MANDT</FIELDNM>
+    <TEXTSHORT>Client</TEXTSHORT>
+    <TEXTLONG>Client (special Logic in Virtual Provider)</TEXTLONG>
+    <CHAPRSNT>2</CHAPRSNT>
+    <CHANAV>2</CHANAV>
+    <CHASEL>5</CHASEL>
+    <CHABASNM>0MANDT</CHABASNM>
+    <NOVALFL>X</NOVALFL>
+    <NOLANGU>X</NOLANGU>
+    <TXTMDFL>X</TXTMDFL>
+    <DATATP>NUMC</DATATP>
+    <INTLEN>000003</INTLEN>
+    <CONTTIMESTMP>20130801091858</CONTTIMESTMP>
+    <BWAPPL>BW</BWAPPL>
+    <AUTHRELFL>X</AUTHRELFL>
+    <TXTTIMFL>0</TXTTIMFL>
+    <TXTTABFL>1</TXTTABFL>
+    <CNVSTATE>0</CNVSTATE>
+    <SIDCONVERT>V</SIDCONVERT>
+    <SIDMONFL>X</SIDMONFL>
+    <OUTPUTLEN>000003</OUTPUTLEN>
+    <TXTTAB>/BI0/TMANDT</TXTTAB>
+    <F4QUERYEXEC>Q</F4QUERYEXEC>
+    <INFOAREA>NODESNOTCONNECTED</INFOAREA>
+    <LENG>000003</LENG>
+    <CHATP>FIX</CHATP>
+    <MDRCLNM>CL_RSMD_RS_0CLIENT</MDRCLNM>
+    <F4DEFAULT>M</F4DEFAULT>
+   </IOBJ>
+  </asx:values>
+ </asx:abap>
+</abapGit>

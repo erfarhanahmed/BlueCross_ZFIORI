@@ -1,0 +1,3 @@
+sap.ui.define(["eximapp/controller/mainmenucontroller","sap/ui/core/mvc/Controller","sap/ui/core/Fragment","sap/ui/core/Popup"],function(e,o,r){"use strict";return e.extend("eximapp.controller.View1",{onInit:function(){},OnGenericTilePress:function(e){co+
+nsole.log(e);let o=e.getSource().getProperty("url");var r=sap.ui.core.UIComponent.getRouterFor(this);r.navTo(o)}})});                                                                                                                                          
+//# sourceMappingURL=View1.controller.js.map                                                                                                                                                                                                                   

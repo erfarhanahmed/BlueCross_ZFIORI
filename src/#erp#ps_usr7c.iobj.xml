@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_IOBJ" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <IOBJ>
+    <INFOOBJECT>/ERP/PS_USR7C</INFOOBJECT>
+    <VERSION>A</VERSION>
+    <TYPE>UNI</TYPE>
+    <OBJSTAT>ACT</OBJSTAT>
+    <ACTIVFL>X</ACTIVFL>
+    <FIELDNM>/B631/S_PS_USR7C</FIELDNM>
+    <CONTREL>PREDEV</CONTREL>
+    <TEXTSHORT>User Field 7 Curr</TEXTSHORT>
+    <TEXTLONG>User Field 7 Currency for Value</TEXTLONG>
+    <CHAPRSNT>1</CHAPRSNT>
+    <CHANAV>0</CHANAV>
+    <CHASEL>0</CHASEL>
+    <CHABASNM>0CURRENCY</CHABASNM>
+    <BCHREFFL>X</BCHREFFL>
+    <TXTSHFL>X</TXTSHFL>
+    <TXTMDFL>X</TXTMDFL>
+    <DATATP>CUKY</DATATP>
+    <INTLEN>000005</INTLEN>
+    <CHKTAB>TCURC</CHKTAB>
+    <UNITP>CUR</UNITP>
+    <CONTTIMESTMP>20110916084140</CONTTIMESTMP>
+    <BWAPPL>BW</BWAPPL>
+    <TXTTABFL>1</TXTTABFL>
+    <SIDCONVERT>N</SIDCONVERT>
+    <OUTPUTLEN>000005</OUTPUTLEN>
+    <CHNTAB>TCURC</CHNTAB>
+    <TXTTAB>TCURT</TXTTAB>
+    <F4QUERYEXEC>Q</F4QUERYEXEC>
+    <LENG>000005</LENG>
+    <CHATP>FIX</CHATP>
+    <MDRCLNM>CL_RSMD_RS_0CURRENCY</MDRCLNM>
+    <F4DEFAULT>M</F4DEFAULT>
+   </IOBJ>
+  </asx:values>
+ </asx:abap>
+</abapGit>

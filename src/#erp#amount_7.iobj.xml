@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_IOBJ" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <IOBJ>
+    <INFOOBJECT>/ERP/AMOUNT_7</INFOOBJECT>
+    <VERSION>A</VERSION>
+    <TYPE>KYF</TYPE>
+    <OBJSTAT>ACT</OBJSTAT>
+    <ACTIVFL>X</ACTIVFL>
+    <FIELDNM>/B631/S_AMOUNT_7</FIELDNM>
+    <TEXTSHORT>Amount in freely def</TEXTSHORT>
+    <TEXTLONG>Amount in freely defined currency 7</TEXTLONG>
+    <NOVALFL>X</NOVALFL>
+    <DATATP>CURR</DATATP>
+    <INTLEN>000009</INTLEN>
+    <KYFTP>AMO</KYFTP>
+    <AGGRGEN>SUM</AGGRGEN>
+    <AGGREXC>SUM</AGGREXC>
+    <UNINM>/ERP/CURR_7</UNINM>
+    <CONTTIMESTMP>20151204142225</CONTTIMESTMP>
+    <TXTDEF>1</TXTDEF>
+    <TXTTABFL>0</TXTTABFL>
+    <SIDCONVERT>N</SIDCONVERT>
+    <OUTPUTLEN>000023</OUTPUTLEN>
+    <LENG>000017</LENG>
+    <DECIMALS>000002</DECIMALS>
+   </IOBJ>
+  </asx:values>
+ </asx:abap>
+</abapGit>
